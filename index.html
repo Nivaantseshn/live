@@ -2073,8 +2073,17 @@
     }
 
     @keyframes promoPulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.35; transform: scale(0.7); }
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.35;
+        transform: scale(0.7);
+      }
     }
 
     .promo-presents {
@@ -2121,7 +2130,7 @@
       font-size: 13.5px;
     }
 
-    .promo-meta div + div {
+    .promo-meta div+div {
       border-top: 1px solid var(--line);
     }
 
@@ -2194,6 +2203,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
+
       .promo,
       .promo-card {
         transition: none;
@@ -2276,15 +2286,36 @@
     }
 
     @keyframes sAlertRing {
-      0% { transform: scale(1); opacity: 0.7; }
-      100% { transform: scale(1.18, 1.5); opacity: 0; }
+      0% {
+        transform: scale(1);
+        opacity: 0.7;
+      }
+
+      100% {
+        transform: scale(1.18, 1.5);
+        opacity: 0;
+      }
     }
 
     @keyframes sAlertNudge {
-      0%, 90%, 100% { transform: translateY(0); }
-      93% { transform: translateY(-6px); }
-      96% { transform: translateY(0); }
-      98% { transform: translateY(-3px); }
+
+      0%,
+      90%,
+      100% {
+        transform: translateY(0);
+      }
+
+      93% {
+        transform: translateY(-6px);
+      }
+
+      96% {
+        transform: translateY(0);
+      }
+
+      98% {
+        transform: translateY(-3px);
+      }
     }
 
     @media (max-width: 640px) {
@@ -2297,6 +2328,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
+
       .s-alert,
       .s-alert.show,
       .s-alert::after,
@@ -2419,6 +2451,32 @@
         <p>Each aftermovie lives on our Instagram. Tap a session to watch it.</p>
       </div>
       <div class="tracklist">
+
+        <a class="track"
+          href="https://www.instagram.com/reel/DhK570zIZ2i/?utm_source=ig_web_copy_link&amp;jplx=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA=="
+          target="_blank" rel="noopener" data-session-id="7" data-title="Sunset Klub"
+          data-desc="A rooftop sundowner built around the golden hour, with music, a flea market, food, drinks and pool access."
+          data-vibe="Golden Hour · Rooftop Sundowner · Flea Market" data-date="Session 07 · Clay, Dombivli"
+          data-insta="https://www.instagram.com/reel/DhK570zIZ2i/?utm_source=ig_web_copy_link&amp;jplx=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA==">
+          <span>
+            <span class="track-title">Sunset Klub</span>
+            <span class="track-desc">A golden hour dancefloor on a rooftop.</span>
+          </span>
+          <span class="track-link">Preview &amp; aftermovie <span class="arrow">↗</span></span>
+        </a>
+
+        <a class="track"
+          href="https://www.instagram.com/reel/DfuNl8CIaDm/?utm_source=ig_web_copy_link&amp;jplx=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA=="
+          target="_blank" rel="noopener" data-session-id="6" data-title="Groovyard"
+          data-desc="A Halloween night of raw, deep, pulsating electronic frequencies."
+          data-vibe="Techno · Melodic Techno · Trance · Hardgroove" data-date="Session 06 · Kalyan"
+          data-insta="https://www.instagram.com/reel/DfuNl8CIaDm/?utm_source=ig_web_copy_link&amp;jplx=MzRlODBiNWFlZA==&amp;avpt=MzRlODBiNWFlZA==">
+          <span>
+            <span class="track-title">Groovyard</span>
+            <span class="track-desc">A Night in Berlin, dressed to haunt.</span>
+          </span>
+          <span class="track-link">Preview &amp; aftermovie <span class="arrow">↗</span></span>
+        </a>
 
         <a class="track"
           href="https://www.instagram.com/reel/DdwK-dRIdrc/?utm_source=ig_web_button_share_sheet&amp;stkn=MzRlODBiNWFlZA=="
@@ -2627,11 +2685,11 @@
       <div class="rsvp-panel">
         <div class="rsvp-info">
           <p class="eyebrow">Upcoming session</p>
-          <p class="rsvp-event" id="eventTitleDisplay">Nivaant Sessions Presents - Sunset Klub </p>
+          <p class="rsvp-event" id="eventTitleDisplay">Announcing Soon</p>
           <p class="rsvp-meta" style="font-size:15px; line-height:1.7; color:var(--grey); margin-bottom:32px;">
-            Date : 6th December 2026<br />
-            Time : 04:30 PM Onwards<br />
-            Location : Clay, Dombivli<br />
+            Date : Announcing Soon<br />
+            Time : Announcing Soon<br />
+            Location : Announcing Soon<br />
           </p>
 
           <div class="capacity-status">
@@ -2641,15 +2699,17 @@
         </div>
 
         <div class="rsvp-action">
-          <p class="eyebrow">Book your tickets</p>
+          <p class="eyebrow">Join the waitlist</p>
           <p style="color:var(--grey); font-size:14px; margin-bottom:24px; max-width:34ch;">
-            Tickets for Sunset Klub are booked through Sort My Scene. You'll be taken to their page to complete your
-            booking.
+            You'll be taken directly to our official Google Form to complete your registration. Responses land straight
+            in our records.
           </p>
-          <a class="btn" id="mainRsvpBtn" href="https://sortmyscene.com/event/sunsetm-klub-dec-06-2026" target="_blank" rel="noopener">
-            Get Tickets Now <span class="arrow">↗</span>
+          <a class="btn" id="mainRsvpBtn"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfRnSWOWOzt9DvMT_VAz10O4qCwRqctT8sf8DVuNQfCuqP-vA/viewform?usp=sharing&amp;ouid=105317121464833486648"
+            target="_blank" rel="noopener">
+            Join the Waitlist <span class="arrow">↗</span>
           </a>
-          <p class="rsvp-confirmation-note">Spaces are limited. Book early.</p>
+          <p class="rsvp-confirmation-note">Submission ≠ confirmation. Confirmed guests will receive invite details.</p>
         </div>
       </div>
 
@@ -2746,7 +2806,7 @@
       <div class="promo-live"><i></i> Upcoming Session</div>
       <p class="promo-presents">Nivaant Sessions presents</p>
       <h2 class="promo-title" id="promoTitle">Sunset Klub</h2>
-    
+
 
       <div class="promo-meta">
         <div><span>Date</span><b>06th December 2026</b></div>
@@ -2762,14 +2822,17 @@
       </div>
 
       <div class="promo-actions">
-        <a class="btn" id="promoRsvpBtn" href="https://sortmyscene.com/event/sunsetm-klub-dec-06-2026" target="_blank" rel="noopener">Get Tickets Now <span class="arrow">↗</span></a>
+        <a class="btn" id="promoRsvpBtn"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSfRnSWOWOzt9DvMT_VAz10O4qCwRqctT8sf8DVuNQfCuqP-vA/viewform?usp=sharing&amp;ouid=105317121464833486648"
+          target="_blank" rel="noopener">Join the Waitlist <span class="arrow">↗</span></a>
         <button class="btn btn-ghost" id="promoLater" type="button">Maybe later</button>
       </div>
     </div>
   </div>
 
   <!-- ================= UPCOMING SESSION ALERT PILL ================= -->
-  <button class="s-alert" id="sessionAlert" type="button" aria-label="Upcoming session: Sunset Klub, 6th December. View details">
+  <button class="s-alert" id="sessionAlert" type="button"
+    aria-label="Upcoming session: Sunset Klub, 6th December. View details">
     <span class="s-alert-dot"></span>
     <span class="s-alert-text">
       <small>Upcoming session</small>
@@ -2800,30 +2863,12 @@
       }
 
       // ================= PRIMARY RSVP BUTTON =================
-      // Sunset Klub (6 Dec 2026) ticketing link (Sort My Scene).
-      // If this is ever left empty, both buttons show "Tickets Opening Soon" and do nothing.
-      var TICKET_URL = 'https://sortmyscene.com/event/sunsetm-klub-dec-06-2026';
       var mainRsvpBtn = document.getElementById('mainRsvpBtn');
-      var promoRsvpBtnEl = document.getElementById('promoRsvpBtn');
-      var capacityTextEl = document.getElementById('capacityText');
-      [mainRsvpBtn, promoRsvpBtnEl].forEach(function (btn) {
-        if (!btn) return;
-        if (TICKET_URL) {
-          btn.href = TICKET_URL;
-          btn.target = '_blank';
-          btn.rel = 'noopener';
-          btn.innerHTML = 'Get Tickets Now' + ' <span class="arrow">↗</span>';
-          if (btn === mainRsvpBtn) btn.addEventListener('click', function () { showToast('Taking you to Sort My Scene ↗', 2500); });
-        } else {
-          btn.removeAttribute('href');
-          btn.removeAttribute('target');
-          btn.setAttribute('aria-disabled', 'true');
-          btn.style.opacity = '0.6';
-          btn.style.cursor = 'default';
-          btn.innerHTML = 'Tickets Opening Soon';
-        }
-      });
-      if (capacityTextEl) capacityTextEl.textContent = TICKET_URL ? 'TICKETS LIVE' : 'TICKETS OPENING SOON';
+      if (mainRsvpBtn) {
+        mainRsvpBtn.addEventListener('click', function () {
+          showToast('Opening official Google Form ↗', 2500);
+        });
+      }
 
       // ================= LIVE COUNTDOWN TIMER =================
       var cdDays = document.getElementById('cdDays');
